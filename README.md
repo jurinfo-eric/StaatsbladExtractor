@@ -1,10 +1,16 @@
 # Staatsblad Extractor
 
+[![Download voor Windows](https://img.shields.io/badge/DOWNLOAD_VOOR_WINDOWS-22863A?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/jurinfo-eric/StaatsbladExtractor/releases/latest/download/StaatsbladExtractor.exe)
+
+**Gratis · Versie 1.0.1 · Windows 64-bit**
+
 Een Nederlandstalig Windows-programma om op basis van een titel één akte uit een pdf van het Belgisch Staatsblad te halen en als afzonderlijke pdf te bewaren.
 
 ## Download en installatie
 
-Ga naar [Releases](../../releases) voor beschikbare Windows-versies. Download een volledige Windows x64-versie van `StaatsbladExtractor.exe` zodra die beschikbaar is. Een zelfvoorzienende versie vereist geen afzonderlijke .NET-installatie. Open het bestand op Windows.
+Klik op de groene downloadknop bovenaan deze pagina om StaatsbladExtractor.exe te downloaden. Bewaar het bestand op je computer en dubbelklik erop om het programma te starten.
+
+Het programma is geschikt voor Windows 64-bit. Er is geen afzonderlijke .NET-installatie vereist bij gebruik van de zelfstandige versie.
 
 ## Gebruik
 
