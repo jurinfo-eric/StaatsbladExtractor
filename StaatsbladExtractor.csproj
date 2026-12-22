@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- make_exe.BAT geeft hier de versie van de geïnstalleerde .NET SDK door. -->
+    <DotNetVersie Condition="'$(DotNetVersie)' == ''">10</DotNetVersie>
+    <TargetFramework>net$(DotNetVersie).0-windows</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>StaatsbladExtractor</RootNamespace>
+    <AssemblyName>StaatsbladExtractor</AssemblyName>
+    <Version>1.0.1</Version>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <SatelliteResourceLanguages>nl</SatelliteResourceLanguages>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Vaste versies. PDFsharp NIET verhogen: vanaf versie 6.5 is de licentie AGPL-3.0 in plaats van MIT. -->
+    <PackageReference Include="PdfPig" Version="[0.1.16]" />
+    <PackageReference Include="PDFsharp" Version="[6.2.4]" />
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="[10.0.16]" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Teksten\*.txt" LogicalName="%(Filename)%(Extension)" />
+    <EmbeddedResource Include="Licenties\*.txt" LogicalName="Licenties/%(Filename)%(Extension)" />
+  </ItemGroup>
+
+</Project>

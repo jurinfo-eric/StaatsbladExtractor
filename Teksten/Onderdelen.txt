@@ -1,0 +1,8 @@
+LICENTIES VAN DE GEBRUIKTE ONDERDELEN
+
+Dit programma bevat onderstaande onderdelen van derden. Ze zijn ongewijzigd gebruikt. De licenties volgen hieronder in de oorspronkelijke taal.
+
+- PdfPig 0.1.16: Apache License 2.0
+- PDFsharp 6.2.4: MIT
+- Microsoft .NET-runtime en Windows Forms: MIT
+- Microsoft.Extensions.Logging.Abstractions 8.0.3, Microsoft.Extensions.DependencyInjection.Abstractions 8.0.2 en System.Security.Cryptography.Pkcs 10.0.16: MIT

@@ -1,0 +1,25 @@
+VOORWAARDEN EN DISCLAIMER
+
+1. Wat het programma doet
+Dit programma haalt één akte (wet, besluit, omzendbrief, bericht) uit een pdf van het Belgisch Staatsblad en bewaart die als een nieuwe pdf.
+
+2. Wat het programma op uw computer doet
+Alles gebeurt op uw eigen computer. Het programma maakt geen verbinding met het internet en verstuurt niets. Uw oorspronkelijke pdf wordt niet gewijzigd. Het programma schrijft de pdf's die u opslaat en één klein tekstbestand dat uw akkoord onthoudt (akkoord.txt in %LOCALAPPDATA%\StaatsbladExtractor). Windows kan bij het starten onderdelen van het programma uitpakken in uw tijdelijke map.
+
+3. Geen officiële uitgave
+Dit is geen programma van het Belgisch Staatsblad of van de overheid. Een opgeslagen pdf is een uittreksel en geen officiële publicatie. Enkel de tekst die het Belgisch Staatsblad zelf heeft bekendgemaakt, is authentiek: www.ejustice.just.fgov.be.
+
+4. Controleer het resultaat
+Het programma bepaalt automatisch waar een akte begint en eindigt. Dat kan fout lopen, waardoor tekst ontbreekt of te veel wordt overgenomen. Vergelijk het resultaat met het origineel voordat u het gebruikt. Later gepubliceerde wijzigingen, errata of vernietigingen worden niet vermeld.
+
+5. Geen juridisch advies
+Het programma en de pdf's die het maakt, zijn geen juridisch advies.
+
+6. Persoonsgegevens
+Het Staatsblad bevat namen en andere gegevens van personen. Wie die gegevens verder gebruikt of verspreidt, is zelf verantwoordelijk voor het naleven van de privacywetgeving (AVG).
+
+7. Geen garantie en aansprakelijkheid
+Het programma wordt aangeboden zoals het is, zonder enige garantie. U gebruikt het op eigen verantwoordelijkheid. Voor zover de wet dat toelaat, is de maker niet aansprakelijk voor schade door het gebruik van het programma of van de resultaten.
+
+8. Onderdelen van derden
+Het programma gebruikt vrije onderdelen van andere makers. Hun licenties staan onder "Over", tabblad "Licenties".

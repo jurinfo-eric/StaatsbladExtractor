@@ -1,0 +1,13 @@
+Haalt op basis van een titel één wet, besluit, omzendbrief of bericht uit een pdf van het Belgisch Staatsblad en bewaart die als nieuwe pdf.
+
+Dit programma is niet verbonden met het Belgisch Staatsblad, de FOD Justitie of een andere overheid.
+
+Op officiële akten van de overheid rust in België geen auteursrecht (artikel XI.172, § 2, van het Wetboek van economisch recht).
+
+Gebruikte onderdelen:
+
+- PdfPig 0.1.16 (Apache License 2.0): leest de tekst van de pdf.
+- PDFsharp 6.2.4 (MIT): schrijft de nieuwe pdf.
+- Microsoft .NET en Windows Forms, met enkele bijbehorende bibliotheken (MIT): laten het programma werken.
+
+De volledige licentieteksten staan op het tabblad "Licenties", de voorwaarden op het tabblad "Disclaimer".

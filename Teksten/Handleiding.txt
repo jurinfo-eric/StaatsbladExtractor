@@ -1,0 +1,21 @@
+KORTE HANDLEIDING
+
+1. Klik op "Pdf kiezen..." en kies een pdf van het Belgisch Staatsblad. U kunt de pdf ook in het venster slepen.
+
+2. Het programma zoekt alle wetten, besluiten, omzendbrieven en berichten in de pdf en toont ze in een lijst.
+
+3. Plak of typ de titel. Dat mag de volledige titel zijn, een paar kenmerkende woorden (bv. "omzendbrief GPI 48"), de Franse titel of het nummer. Plakt u een regel uit de inhoudstafel, laat dan "bl. 20687" gerust staan: dat helpt om akten met dezelfde titel uit elkaar te houden.
+
+4. Is er één duidelijke treffer, dan wordt die vanzelf aangeduid. Lijken er meerdere op uw titel, klik dan de juiste aan.
+
+5. Klik op "Akte opslaan als nieuwe pdf...". Het programma stelt een korte naam voor, bv. "2006-03-17 Omzendbrief GPI 48 - opleiding en training in geweldbeheersing". U kunt die nog aanpassen.
+
+
+GOED OM TE WETEN
+
+- De nieuwe pdf bevat de akte in alle talen waarin ze verschijnt, met de bijlagen en de oorspronkelijke opmaak.
+- Begint of eindigt de akte halverwege een pagina, dan blijft de rest van die pagina wit.
+- In bestandsnamen staat KB voor koninklijk besluit, MB voor ministerieel besluit, BVR voor besluit van de Vlaamse Regering, cao voor collectieve arbeidsovereenkomst en PC of PSC voor paritair (sub)comité.
+- Van gescande pdf's (foto's van pagina's) kan het programma de tekst niet lezen.
+- De losse berichten achteraan in het Staatsblad (wettelijke bekendmakingen) worden niet apart herkend.
+- Kijk na het opslaan altijd even of het begin en het einde van de akte kloppen.

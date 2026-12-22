@@ -1,0 +1,15 @@
+# .NET / Visual Studio
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.pdb
+exe/
+publish/
+*.exe
+*.dll
+# Lokale bestanden
+akkoord.txt
+*.pdf
+.env
